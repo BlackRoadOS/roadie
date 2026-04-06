@@ -1,0 +1,15 @@
+name = "roadie-blackroad"
+main = "src/worker.js"
+compatibility_date = "2026-03-31"
+
+[ai]
+binding = "AI"
+
+[[routes]]
+pattern = "roadie.blackroad.io/*"
+zone_name = "blackroad.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "roadie"
+database_id = "e82d5140-cd8f-452c-b136-2ddfe0e805ca"
